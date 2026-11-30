@@ -734,7 +734,7 @@ export function Fees() {
             setMessage("Verifying your payment...");
 
             const verifyResponse = await fetch(
-              "http://localhost:5000/api/payments/verify",
+              "https://edupulse-backend-tux3.onrender.com/api/payments/verify",
               {
                 method: "POST",
                 headers: {
