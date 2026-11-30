@@ -1,0 +1,5 @@
+import React from "react";
+import { Menu, Bell, Sun, Moon } from "lucide-react";
+export default function Topbar({ title, user, theme, toggleTheme, openMenu }) {
+  return <header className="topbar"><div className="topbar-left"><button className="icon-button menu-button" onClick={openMenu}><Menu size={20}/></button><div><div className="breadcrumb">EduPulse <span>/</span> {title}</div><h1>{title}</h1></div></div><div className="topbar-actions"><button className="icon-button theme-button" onClick={toggleTheme} title="Toggle theme">{theme==="dark"?<Sun size={19}/>:<Moon size={19}/>}</button><button className="icon-button notification-button" title="Notifications"><Bell size={19}/><i/></button><div className="user-chip"><span className="avatar">{user.name.charAt(0).toUpperCase()}</span><span>{user.name}</span></div></div></header>;
+}
