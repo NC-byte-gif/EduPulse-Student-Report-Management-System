@@ -183,18 +183,28 @@ Open the frontend URL in your browser.
 
 ---
 
-## 🔐 Demo Login Credentials
+## 🔐 Login and Account Registration
 
-Use these demonstration accounts to explore the application.
+### Live Application
+https://edupulse-frontend-vpmf.onrender.com
 
-| Role | Username | Password |
-|---|---|---|
-| Student | `student1` | `Stud@123` |
-| Parent | `parent1` | `Parent@123` |
-| Teacher | `teacher1` | `Teach@123` |
+### How to Create an Account
 
-These credentials are intended only for the local demonstration environment.
+1. Open the EduPulse website.
+2. Click **Create an account** on the login page.
+3. Select your account type: Student, Parent, or Teacher.
+4. Enter your full name.
+5. Create a username and password.
+6. Click **Create account**.
+7. Return to the login page.
+8. Sign in using your registered username, password, and account type.
 
+### Important Notes
+
+- New users should create an account before logging in.
+- Use the same account type selected during registration.
+- Demo accounts may need to be recreated if the database is reset.
+- Keep your login credentials secure.
 ---
 
 ## 💳 Razorpay Payment Integration
