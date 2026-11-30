@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { GraduationCap, Eye, EyeOff } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://edupulse-backend-tux3.onrender.com/api";
 
 export default function Auth({ onLogin }) {
   const [mode, setMode] = useState("login");
