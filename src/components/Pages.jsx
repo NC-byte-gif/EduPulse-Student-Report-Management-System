@@ -641,7 +641,7 @@ export function Fees() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/payments/history",
+        "https://edupulse-backend-tux3.onrender.com/api/payments/history",
         {
           headers: {
             Authorization: `Bearer ${token}`
