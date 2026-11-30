@@ -702,7 +702,7 @@ export function Fees() {
 
       // Create order using backend
       const orderResponse = await fetch(
-        "http://localhost:5000/api/payments/create-order",
+        "https://edupulse-backend-tux3.onrender.com/api/payments/create-order",
         {
           method: "POST",
           headers: {
